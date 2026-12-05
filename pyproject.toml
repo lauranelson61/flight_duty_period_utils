@@ -1,6 +1,6 @@
 [project]
 name = "flight-duty-period-utils"
-version = "0.1.3"
+version = "0.1.4"
 description = "Library for computing flight crew duty periods and rest requirements based on EASA FTL and FAA Part 117 rules"
 requires-python = ">=3.10"
 dependencies = []
